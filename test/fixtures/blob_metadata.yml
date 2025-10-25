@@ -1,0 +1,11 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  external_id: MyString
+  storage_backend: MyString
+  size: 1
+
+two:
+  external_id: MyString
+  storage_backend: MyString
+  size: 1
